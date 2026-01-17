@@ -1,1 +1,1 @@
-Line 1: This is a sample line to create conflict
+Line 1: featureBranchA change
