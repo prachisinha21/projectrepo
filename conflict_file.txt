@@ -1,2 +1,6 @@
+<<<<<<< HEAD
 Line 1: Main branch change 
+=======
+Line 1: Main branch change
+>>>>>>> collaboratorUpdate
 Line 2: featureBranchA change
